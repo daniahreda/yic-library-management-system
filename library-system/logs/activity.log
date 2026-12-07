@@ -1,0 +1,9 @@
+[2026-12-07 15:17:27] [LOGIN] User #11 (daniah@hotmail.com) logged in as student
+[2026-12-07 15:17:33] [LOGOUT] User #11 logged out
+[2026-12-07 15:17:53] [REGISTER] New student registered: ajwan@hotmail.com
+[2026-12-07 15:18:02] [LOGIN] User #13 (ajwan@hotmail.com) logged in as student
+[2026-12-07 15:18:27] [LOGOUT] User #13 logged out
+[2026-12-07 15:18:33] [LOGIN] User #1 (admin@library.local) logged in as admin
+[2026-12-07 15:20:43] [LOAN_ISSUED] User #1 borrowed Book #11 until 2026-12-21
+[2026-12-07 15:20:48] [LOAN_RETURNED] Loan #15 returned for User #1
+[2026-12-07 15:20:50] [LOGOUT] User #1 logged out
